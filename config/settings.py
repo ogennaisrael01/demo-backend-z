@@ -129,7 +129,12 @@ REST_FRAMEWORK = {
 }
 
 CORS_ALLOWED_ORIGINS = [
-    "*",
+    "https://demo-frontend-2h7tw3zk5-ogennaisrael98-3951s-projects.vercel.app",
+]
+
+# Allow any Vercel preview URLs for your frontend automatically
+CORS_ALLOWED_ORIGIN_REGEXES = [
+    r"^https://demo-frontend-.*\.vercel\.app$",
 ]
 
 CORS_ALLOW_CREDENTIALS = True
