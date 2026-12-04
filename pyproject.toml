@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "dj-database-url>=3.1.2",
+    "django-cors-headers>=4.9.0",
     "djangorestframework>=3.18.3",
     "dotenv>=0.9.9",
     "google-genai>=3.7.0",
